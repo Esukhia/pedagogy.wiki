@@ -27,22 +27,22 @@
    *  Use Fluency activities. སྐབས་འདིར་བྱང་ཚད་ཀྱི་བྱེད་སྒོ་གང་རུང་བཀོལ་དགོས།
    *  Teacher may help the students. དགེ་རྒན་གྱིས་རམ་འདེགས་དང་རོགས་རམ་བྱེད་དགོས།
 ### 6. Produce actual output and share བསྒྲུབ་བྱ་དངོས་གཞི། 
-   *  འདིར་སློབ་མ་དངོས་ཡུལ་དུ་སོང་ནས་དཔེ་མཚོན་ནང་བཞིན་གྱི་བརྙན་དང་སྒྲ་སོགས་ལེན་དགོས།
-   *  སྐབས་འདིར་དཔེ་མཚོན་ནང་བཞིན་ཡོང་བར་འབད་བརྩོན་བྱེད་དགོས།
-   *  བསྒྲུབ་བྱ་སྒྲུབ་རྗེས་སློབ་གྲྭའི་དྲ་རྒྱ་སོགས་ཀྱི་སྟེང་འགོད་དགོས།
+   *  Students need to make the actual Output in real situation. འདིར་སློབ་མ་དངོས་ཡུལ་དུ་སོང་ནས་དཔེ་མཚོན་ནང་བཞིན་གྱི་བརྙན་དང་སྒྲ་སོགས་ལེན་དགོས།
+   *  The final output should similar to sample output. སྐབས་འདིར་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དེ་དཔེ་མཚོན་ནང་བཞིན་ཡོང་བར་འབད་བརྩོན་བྱེད་དགོས།
+   *  The Output should publish on any social media and share. བསྒྲུབ་བྱའི་མཐའ་འབྲས་སློབ་གྲྭའི་དྲ་རྒྱ་སོགས་ཀྱི་སྟེང་འགོད་དགོས།
 
-# Mission Plan SOP
+# Mission Plan SOP བསྒྲུབ་བྱ་འཆར་འགོད་སྒྲིག་སྟངས་ཀྱི་རིམ་པ།
 
-1. Copy the mission plan template above
-2. Open the following documents:
-   *  Curriculum Plan
-   *  Virgin Activities Templates 
+1. Copy the [mission plan template](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit) དྲ་ཐག་འདི་ནང་གི་ཡིག་ཆ་ལས་[བསྒྲུབ་བྱ་འཆར་འགོད་ཀྱི་མ་དཔེ་བཤུས།](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit)
+2. Open the following documents: གཤམ་གྱི་ཡིག་ཆ་ཁག་ཁ་ཕྱེ། 
+   *  [Curriculum Plan](https://docs.google.com/spreadsheets/d/1h9b4RYENso7JWyfuphaAzmUFqTe1lUyGOG_60ssA2gk/edit#gid=0)
+   *  [Virgin Activities Templates](https://docs.google.com/document/d/1M7dryHgZTX0EafKm7IAs42ASWsT4uVRow9ZfY3uDhQc/edit#) 
    *  [Activitis with SOP](https://docs.google.com/spreadsheets/d/1ECfxSfEOHI5mYdo5v5m-0hSwRmp3HFk-DXdbOm4Ag_k/edit#gid=0) 
-3. ID level & topic of the lesson
-4. Define the new skill in a “can do” sentence
-5. Think of mission that will give this new ability to the student
-6. Define the output of the mission (sharable i.e. video clip, post)
-7. Find/create a sample of the mission output (བརྒྱུབ་བྱའི་མཐའ་འབྲས་ཀྱི་མ་དཔེ།)
+3. ID level & topic of the lesson. གནས་ཚད་དང་སློབ་ཚན་གྱི་བརྗོད་གཞི་གསལ་བོ་བྲིས།
+4. Define the new skill in a “can do” sentence. སྦྱངས་བྱ་གསར་བ་འམ་བྱེད་ནུས་གསལ་བྱེད་བྲིས།
+5. Think of mission that will give this new ability to the student. 
+6. Define the output of the mission (sharable i.e. video clip, post). བསྒྲུབ་བྱའི་མཐའ་འབྲས་གང་ཡིན་གསལ་བོ་བྲིས། ( བརྙན་དང་། སྒྲ རྩོམ་ཐུང་སོགས་དྲ་ཐོག་ཏུ་སྤེལ་ཐུབ་པ་ཞིག་དགོས།)
+7. Find/create a sample of the mission outputྲ
 8. Take input from any previously created lesson
    * The content of this input should basically be the SAME as the designated final creation (བརྒྱུབ་བྱའི་མཐའ་འབྲས།). 
    * In case the original lesson plan does not contain input which is same as the desired བརྒྱུབ་བྱ, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input.
