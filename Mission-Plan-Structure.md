@@ -6,16 +6,16 @@
 **Mission Instruction བསྒྲུབ་བྱ་ངོ་སྤྲོད།**| Briefly explain how to do the output. མཐའ་འབྲས་ཇི་ལྟར་སྒྲུབ་དགོས་མིན་གྱི་སྐོར་ལ་འགྲེལ་བཤད་ཐུང་ཐུང་། | **Share སྤེལ་ཡུལ།** | Where to share or publish the output. མཐའ་འབྲས་སྤེལ་ས་གང་ཡིན་གསལ་བོ་འབྲི་དགོས།
 **Teacher's resposibility དགེ་རྒན་གྱི་ལས་འགན།** |                | **Student's responsibility སློབ་ཕྲུག་གི་ལས་འགན།**   
 ### 1. Q&A, Revision དྲི་ལན་དང་བསྐྱར་སྦྱོང་། 
-   *  Revise the lesson on Arapatsa. དྲ་ཐོག་གི་སློབ་ཚན་དང་འབྲེལ་ཡོད་ཀྱི་དོགས་འདྲི་དང་བསྐྱར་སྦྱོང་།
+   *  Revise the lesson on Arapatsa. དྲ་ཐོག་གི་སློབ་ཚན་བསྐྱར་སྦྱོང་བྱོས། 
    *  Question & Answer. སྐབས་འདིར་སློབ་ཕྲུག་དང་དགེ་རྒན་ཕན་ཚུན་བར་དྲི་བ་དྲི་ལན་གྱི་ལམ་ནས་བསྐྱར་སྦྱོང་བྱེད་དགོས།
    *  Dictation (New Vocabulary, Phrases and sentence.) ཚིག་གསར་དང་། ཚིག་དུམ། ཚིག་གྲུབ་སོགས་ཉན་འབྲི།        
 ### 2. Look at output samples དཔེ་མཚོན་མཉམ་བལྟ། 
    *  Look at the output sample which is already prepare by the teacher. དྲ་ཐོག་གི་སློབ་ཚན་གྱི་བརྗོད་གཞི་དང་འབྲེལ་བའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྲ་སྒྲིག་བྱས་ནས་མཉམ་དུ་བལྟ་དགོས། 
-   *  Output sample can be video, audio, essay, news report etc. སྐབས་འདིའི་དཔེ་མཚོན་ནི་གླེང་མོལ། གཏམ་བཤད། བགྲོ་གླེང་། གསར་འགྱུར་སོགས་བརྙན་དང་། སྒྲ་སོགས་གང་རུང་ནང་ཡོད་པ་ཞིག་ཡིན་དགོས།
+   *  Output sample can be video, audio, essay, news report etc. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནི་གླེང་མོལ། གཏམ་བཤད། བགྲོ་གླེང་། གསར་འགྱུར་སོགས་བརྙན་དང་། སྒྲ་སོགས་གང་རུང་ནང་ཡོད་པ་ཞིག་ཡིན་དགོས།
    *  Use activities from Input to check the comprehension. ལེན་རྩལ་གྱི་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་དཔེ་མཚོན་གྱི་ནང་དོན་རྟོགས་ཡོད་མེད་བལྟ་དགོས། 
 ### 3. Prepare language needed for the output བཤད་འབྲི་གྲ་སྒྲིག 
    *  Students need to learn the grammar structure and vocabulary require for the output. རང་སྐྱ་ཐུབ་པའི་སྒོ་ནས་བསྒྲུབ་བྱ་འགྲུབ་པའི་ཆེད་དུ་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་སོགས་ལ་སྦྱངས་བ་བྱེད་དགོས། 
-   *  Language required for the output should take from output sample. སྐབས་འདིར་དཔེ་མཚོན་གཞི་ལ་བཞག་ནས་བརྡ་སྤྲོད་དང་ཚིག་གསར་ཁག་སྦྱངས་དགོས།
+   *  Language required for the output should take from output sample. སྐབས་འདིར་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གཞི་ལ་བཞག་ནས་བརྡ་སྤྲོད་དང་ཚིག་གསར་ཁག་སྦྱངས་དགོས།
    *  Prepare the required language with activity in advance in case the students dont have any. སྐབས་འདིར་སློབ་མར་བརྡ་སྤྲོད་དང་ཚིག་གནད་ཀྱི་དཀའ་ངལ་མེད་ཚེ་དགེ་རྒན་རང་ངོས་ནས་གྲ་སྒྲིག་བྱེད་དགོས། 
    *  Use language activities. དགེ་རྒན་གྱིས་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་གྲ་སྒྲིག་བྱས་པའི་བརྡ་སྤྲོད་དམ་ཚིག་གསར་ལ་སྦྱངས་བ་བྱེད་དགོས།
 ### 4. Test run the output  ལག་ལེན་ཚོད་ལྟ།
@@ -51,6 +51,6 @@
 11. ID the output. བསྒྲུབ་བྱའི་མཐའ་འབྲས་གཏན་འཁེལ་བྱོས།
 12. Check lesson with advisor. བསྒྲུབ་བྱ་འཆར་འགོད་སློབ་ཚན་འཆར་འགོད་པ་རྒན་པས་འགྲིག་ཡོད་མེད་ལ་ལྟ་དགོས།
      * Adjust as necessary. སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས།
-Test lesson on students. བསྒྲུབ་བྱ་འཆར་འགོད་ཚོད་ལྟ་བྱོས།
+13. Test lesson on students. བསྒྲུབ་བྱ་འཆར་འགོད་ཚོད་ལྟ་བྱོས།
      * Adjust as necessary. སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས། 
-13. Submit lesson to TSL material folder. བསྒྲུབ་བྱ་འཆར་འགོད་གྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་བྱེད་དགོས།
+14. Submit lesson to TSL material folder. བསྒྲུབ་བྱ་འཆར་འགོད་གྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་བྱེད་དགོས།
