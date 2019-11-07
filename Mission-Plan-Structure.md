@@ -24,11 +24,12 @@
    *  Students make one similar to Output sample. སློབ་མ་རང་ངོས་ནས་དཔེ་མཚོན་དང་འདྲ་བོ་ཞིག་བཟོ་དགོས། 
    *  Teacher and students look at Output together. དཔེ་མཚོན་བཟོས་རྗེས་དགེ་རྒན་དང་མཉམ་དུ་བལྟ་དགོས།  
    *  Find out the mistakes. ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་ངོས་འཛིན་བྱེད་དགོས།
-   *  New material should not be introduced.
+   *  New material should ONLY be provided if a necessity of the student. 
 ### 5. Drill where needed བསྐྱར་སྦྱོང་ཡང་སྦྱོང་། 
    *  Correct, drill and improve where it is needed. གོང་དུ་ངོས་འཛིན་བྱས་ཟིན་པའི་ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་བསྐྱར་སྦྱོང་ཡང་སྦྱོང་བྱེད་དགོས།
    *  Use Fluency activities. སྐབས་འདིར་བྱང་ཚད་ཀྱི་བྱེད་སྒོ་གང་རུང་བཀོལ་དགོས།
    *  Teacher may help the students. དགེ་རྒན་གྱིས་རམ་འདེགས་དང་རོགས་རམ་བྱེད་དགོས།
+   *  New material should NOT be introduced.
 ### 6. Produce actual output and share བསྒྲུབ་བྱ་དངོས་གཞི། 
    *  Students need to make the actual Output in real situation. འདིར་སློབ་མ་དངོས་ཡུལ་དུ་སོང་ནས་དཔེ་མཚོན་ནང་བཞིན་གྱི་བརྙན་དང་སྒྲ་སོགས་ལེན་དགོས།
    *  The final output should similar to sample output. སྐབས་འདིར་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དེ་དཔེ་མཚོན་ནང་བཞིན་ཡོང་བར་འབད་བརྩོན་བྱེད་དགོས།
