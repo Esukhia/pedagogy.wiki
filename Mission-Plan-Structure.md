@@ -24,6 +24,7 @@
    *  Students make one similar to Output sample. སློབ་མ་རང་ངོས་ནས་དཔེ་མཚོན་དང་འདྲ་བོ་ཞིག་བཟོ་དགོས། 
    *  Teacher and students look at Output together. དཔེ་མཚོན་བཟོས་རྗེས་དགེ་རྒན་དང་མཉམ་དུ་བལྟ་དགོས།  
    *  Find out the mistakes. ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་ངོས་འཛིན་བྱེད་དགོས།
+   *  New material should not be introduced.
 ### 5. Drill where needed བསྐྱར་སྦྱོང་ཡང་སྦྱོང་། 
    *  Correct, drill and improve where it is needed. གོང་དུ་ངོས་འཛིན་བྱས་ཟིན་པའི་ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་བསྐྱར་སྦྱོང་ཡང་སྦྱོང་བྱེད་དགོས།
    *  Use Fluency activities. སྐབས་འདིར་བྱང་ཚད་ཀྱི་བྱེད་སྒོ་གང་རུང་བཀོལ་དགོས།
