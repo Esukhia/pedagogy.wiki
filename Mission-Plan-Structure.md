@@ -47,8 +47,8 @@
 5. Think of mission that will give this new ability to the student. སློབ་ཕྲུག་ལ་ནུས་པ་གསར་བ་སྤྲོད་རྒྱུར་ཕན་པའི་བསྒྲུབ་བྱ་འདེམ།
 6. Define the final creation of the mission (sharable i.e. video clip, post). བསྒྲུབ་བྱའི་མཐའ་འབྲས་གང་ཡིན་གསལ་བོ་བྲིས། ( བརྙན་དང་། སྒྲ རྩོམ་ཐུང་སོགས་དྲ་ཐོག་ཏུ་སྤེལ་ཐུབ་པ་ཞིག་དགོས།)
 7. Find/create a sample of the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་བཟོས་ནས་སྒྲ་སྒྲིག་བྱས་ནས་འཇོག་དགོས།
-8. Take input from any previously created lesson. སློབ་ཚན་སྔོན་མ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་འདེམ།
-   * The content of this input should basically be the SAME as the designated final creation. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་དང་བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ནང་དོན་གཅིག་ཡིན་དགོས། 
+8. Take input from any previously created lesson (or mission plan). སློབ་ཚན་སྔོན་མ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་འདེམ།
+   * The content of this input (creation sample) should basically be the SAME as the designated final creation. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་དང་བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ནང་དོན་གཅིག་ཡིན་དགོས། 
    * In case the original lesson plan does not contain input which is same as the desired final mission, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input. གལ་སྲིད་དེ་སྔོན་བཟོས་པའི་སློབ་ཚན་འཆར་འགོད་ཁག་གི་ནང་དུ་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དང་འཚམས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་མེད་ཚེ། སློབ་ཚན་འཆར་འགོད་པ་དང་མཉམ་དུ་གྲོས་བསྡུས་བྱས་ནས་ལུགས་མཐུན་གྱི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་བཟོས་དགོས།
 9. ID the language activity. བཤད་འབྲི་གྲ་སྒྲིག་གི་བྱེད་སྒོ་འདེམ།(གཏན་འཁེལ་བྱོས།)
 10. ID the fluency activity. བསྐྱར་སྦྱོང་ཡང་སྦྱོང་གི་བྱེད་སྒོ་འདེམ།
