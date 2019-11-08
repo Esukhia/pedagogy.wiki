@@ -1,31 +1,32 @@
 
 ***
-# A) Mission Plan Structure བསྒྲུབ་བྱ་འཆར་འགོད། (སྒྲོམ་གཞི།)
+# A) Mission Plan Structure བསྒྲུབ་བྱ་འཆར་འགོད། (སྤྱི་ཁོག)
 |       |         |            |            |
 ---------|----------|----------|-------------
-**Students སློབ་མ།**  | Immersion མྱུར་སྦྱོང་།, Class འཛིན་གྲྭ, 1:1 དགེ་རྒན་གཅིག་ལ་སློབ་ཕྲུག་གཅིག, TFL བོད་ཡིག་གི་འཁོར་ཡུག་མེད་པའི་སྤྱི་ཚོགས་ནང་བོད་ཡིག་སྦྱོང་བ།  ( choose one, གོང་གི་བཞི་ལས་གཅིག་འདེམས།)|  **Skill རྩལ་གཙོ་བོ།** | ![LISTEN-SPEAK (2)](https://user-images.githubusercontent.com/28594554/68375645-388c4000-016d-11ea-89f5-b2e52a98e741.png)listening & Speaking or Reading & Writting. བཤད་ཉན། འབྲི་ཀློག། (འདི་གཉིས་ཀྱི་ནང་ནས་གཅིག་འདེམས་དགོས།)
-**Can-do བྱེད་ནུས་གསར་བ།** | Mention the can-do statement clearly བྱེད་ནུས་གསར་བ་གང་ཡིན་ཁ་གསལ་འབྲི་དགོས།                       | **Final Creation མཐའ་འབྲས།** | e.g Video, audio, essay, reports etc.
-**Mission Instruction བསྒྲུབ་བྱ་ངོ་སྤྲོད།**| Briefly explain how to do the final creation. མཐའ་འབྲས་ཇི་ལྟར་སྒྲུབ་དགོས་མིན་གྱི་སྐོར་ལ་འགྲེལ་བཤད་ཐུང་ཐུང་། | **Share སྤེལ་ཡུལ།** | Where to share or publish the final creation. མཐའ་འབྲས་སྤེལ་ས་གང་ཡིན་གསལ་བོ་འབྲི་དགོས།
+**Students སློབ་མ།**  | Immersion མྱུར་སྦྱོང་།, Class འཛིན་གྲྭ།, 1:1 དགེ་རྒན་གཅིག་ལ་སློབ་ཕྲུག་གཅིག, TFL བོད་ཡིག་གི་ཁོར་ཡུག་མེད་པའི་སྤྱི་ཚོགས་ནང་བོད་ཡིག་སྦྱོང་བ།  ( choose one, གོང་གི་བཞི་ལས་གཅིག་འདེམས།)|  **Skill རྩལ་གཙོ་བོ།** | listening & Speaking or Reading & Writting. བཤད་ཉན། འབྲི་ཀློག (choose one between this two, འདི་གཉིས་ཀྱི་ནང་ནས་གཅིག་འདེམས་དགོས།)
+**Can-do བྱེད་ནུས་གསར་པ།** | Mention the can-do statement clearly བྱེད་ནུས་གསར་པ་གང་ཡིན་ཁ་གསལ་འབྲི་དགོས།                       | **Final Creation མཐའ་འབྲས།** | e.g Video, audio, essay, reports etc.(དཔེར་ན། བརྙན་ཐུང་དང་། སྒྲ། རྩོམ་ཡིག གསར་འགྱུར་ལ་སོགས་པ། )
+**Mission Instruction བསྒྲུབ་བྱ་ངོ་སྤྲོད།**| Briefly explain how to do the final creation. མཐའ་འབྲས་ཇི་ལྟར་སྒྲུབ་དགོས་མིན་གྱི་སྐོར་ལ་འགྲེལ་བཤད་ཐུང་ཐུང་གནང་། | **Share སྤེལ་ཡུལ།** | Where to share or publish the final creation. མཐའ་འབྲས་སྤེལ་ས་གང་ཡིན་གསལ་པོ་འབྲི་དགོས།
 **Teacher's responsibility དགེ་རྒན་གྱི་ལས་འགན།** |                | **Student's responsibility སློབ་ཕྲུག་གི་ལས་འགན།**   
 ### 1. Q&A, Revision དྲི་ལན་དང་བསྐྱར་སྦྱོང་། 
-   *  Revise the lesson on Arapatsa. དྲ་ཐོག་གི་སློབ་ཚན་བསྐྱར་སྦྱོང་བྱོས། 
-   *  Question & Answer. སྐབས་འདིར་སློབ་ཕྲུག་དང་དགེ་རྒན་ཕན་ཚུན་བར་དྲི་བ་དྲི་ལན་གྱི་ལམ་ནས་བསྐྱར་སྦྱོང་བྱེད་དགོས།
-   *  Dictation (New Vocabulary, Phrases and sentence.) ཚིག་གསར་དང་། ཚིག་དུམ། ཚིག་གྲུབ་སོགས་ཉན་འབྲི།        
+   *  Revise the lesson on Arapatsa. ཨ་ར་པ་ཙ་དྲ་རྒྱ་ནས་སློབ་ཚན་བསྐྱར་སྦྱོང་བྱོས། 
+   *  Question & Answer. སྐབས་འདིར་སློབ་ཕྲུག་དང་དགེ་རྒན་བར་དྲི་བ་དྲི་ལན་གྱི་ལམ་ནས་བསྐྱར་སྦྱོང་བྱེད་དགོས།
+   *  Dictation (New Vocabulary, Phrases and sentence.) ཚིག་གསར་དང་། ཚིག་དུམ། ཚིག་གྲུབ་སོགས་དཔོད་བྲིས་གྱིས།        
 ### 2. Look at creation sample དཔེ་མཚོན་མཉམ་བལྟ། (Input)
-   *  Look at the creation sample which was previously prepare by the teacher. དྲ་ཐོག་གི་སློབ་ཚན་གྱི་བརྗོད་གཞི་དང་འབྲེལ་བའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྲ་སྒྲིག་བྱས་ནས་མཉམ་དུ་བལྟ་དགོས། 
-   *  The creation sample can be video, audio, essay, news report etc. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནི་གླེང་མོལ། གཏམ་བཤད། བགྲོ་གླེང་། གསར་འགྱུར་སོགས་བརྙན་དང་། སྒྲ་སོགས་གང་རུང་ནང་ཡོད་པ་ཞིག་ཡིན་དགོས།
-   *  Use activities from Input to check the comprehension. ལེན་རྩལ་གྱི་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་དཔེ་མཚོན་གྱི་ནང་དོན་རྟོགས་ཡོད་མེད་བལྟ་དགོས། 
-### 3. Prepare language needed for the output/final creation བཤད་འབྲི་གྲ་སྒྲིག 
-   *  Students need to learn the grammar structure and vocabulary require for the output/final creation. རང་སྐྱ་ཐུབ་པའི་སྒོ་ནས་བསྒྲུབ་བྱ་འགྲུབ་པའི་ཆེད་དུ་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་སོགས་ལ་སྦྱངས་བ་བྱེད་དགོས། 
-   *  Language required for the final creation should take from the sample of the final creation. སྐབས་འདིར་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གཞི་ལ་བཞག་ནས་བརྡ་སྤྲོད་དང་ཚིག་གསར་ཁག་སྦྱངས་དགོས།
-   *  Prepare the required language with activity in advance in case the students don't have any. སྐབས་འདིར་སློབ་མར་བརྡ་སྤྲོད་དང་ཚིག་གནད་ཀྱི་དཀའ་ངལ་མེད་ཚེ་དགེ་རྒན་རང་ངོས་ནས་གྲ་སྒྲིག་བྱེད་དགོས། 
-   *  Use language activities. དགེ་རྒན་གྱིས་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་གྲ་སྒྲིག་བྱས་པའི་བརྡ་སྤྲོད་དམ་ཚིག་གསར་ལ་སྦྱངས་བ་བྱེད་དགོས།
+   *  Look at the creation sample which was previously prepared by the teacher. དགེ་རྒན་གྱིས་བཟོས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ལ་ལྟོས། 
+   *  The creation sample can be video, audio, essay, news report etc. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནི་བརྙན་ཐུང་དང་། སྒྲ། རྩོམ་ཡིག གསར་འགྱུར་སོགས་ཅི་རིགས་པ་ཡིན་ཆོག
+   *  Use activities from Input to check the comprehension. ལེན་རྩལ་གྱི་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་རྟོགས་ཡོད་མེད་བལྟ་དགོས། 
+### 3. Prepare language needed for the output/final creation བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ཆེད་དུ་བཤད་འབྲི་གྲ་སྒྲིག་གྱིས། 
+   *  Students need to learn the grammar structure and vocabulary require for the output/final creation. སློབ་མས་བསྒྲུབ་བྱ་ལ་ཉེ་བར་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་སྦྱོང་དགོས། 
+   *  Language required for the final creation should take from the sample of the final creation. བསྒྲུབ་བྱ་ལ་ཉེ་བར་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་རྣམས་ངེས་པར་དུ་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནས་ལེན་དགོས།
+   *  Prepare the required language with activity in advance in case the students don't have any. 
+བྱེད་སྒོ་ལ་ཉེ་བར་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཐ་སྙད་སོགས་སྔོན་ཚུད་ནས་གྲ་སྒྲིག་བྱེད་དགོས། 
+   *  Use language activities. དགེ་རྒན་གྱིས་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་གྲ་སྒྲིག་བྱས་པའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་སོགས་ལ་སྦྱོང་དགོས།
 ### 4. Test run the final creation  ལག་ལེན་ཚོད་ལྟ། (Output)
-   *  Students make one similar to creation sample. སློབ་མ་རང་ངོས་ནས་དཔེ་མཚོན་དང་འདྲ་བོ་ཞིག་བཟོ་དགོས། 
-   *  Use output activities as scaffolding 
+   *  Students make one similar to creation sample. སློབ་མ་རང་ངོས་ནས་དཔེ་མཚོན་དང་འདྲ་བ་ཞིག་བཟོ་དགོས། 
+   *  Use output activities as scaffolding གཏོང་རྩལ་གྱི་བྱེད་སྒོ་རྣམས་བེད་སྤྱོད་གྱིས།
    *  Teacher and students look at the creation together. དཔེ་མཚོན་བཟོས་རྗེས་དགེ་རྒན་དང་མཉམ་དུ་བལྟ་དགོས།  
    *  Find out the mistakes. ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་ངོས་འཛིན་བྱེད་དགོས།
-   *  New material should ONLY be provided if a necessity of the student. 
+   *  New language should ONLY be provided if a necessity of the student. སློབ་ཕྲུག་ལ་ངེས་པར་དུ་དགོས་ན་མ་གཏོགས་ཐ་སྙད་དང་བརྡ་སྤྲོད་གསར་པ་སློབ་མི་ཆོག
 ### 5. Drill where needed བསྐྱར་སྦྱོང་ཡང་སྦྱོང་། 
    *  Correct, drill and improve where it is needed. གོང་དུ་ངོས་འཛིན་བྱས་ཟིན་པའི་ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་བསྐྱར་སྦྱོང་ཡང་སྦྱོང་བྱེད་དགོས།
    *  Use Fluency activities. སྐབས་འདིར་བྱང་ཚད་ཀྱི་བྱེད་སྒོ་གང་རུང་བཀོལ་དགོས།
