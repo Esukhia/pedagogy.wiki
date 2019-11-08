@@ -22,7 +22,7 @@
    *  Use language activities. དགེ་རྒན་གྱིས་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་གྲ་སྒྲིག་བྱས་པའི་བརྡ་སྤྲོད་དམ་ཚིག་གསར་ལ་སྦྱངས་བ་བྱེད་དགོས།
 ### 4. Test run the final creation  ལག་ལེན་ཚོད་ལྟ། (Output)
    *  Students make one similar to creation sample. སློབ་མ་རང་ངོས་ནས་དཔེ་མཚོན་དང་འདྲ་བོ་ཞིག་བཟོ་དགོས། 
-   * Use output activities as scaffolding 
+   *  Use output activities as scaffolding 
    *  Teacher and students look at the creation together. དཔེ་མཚོན་བཟོས་རྗེས་དགེ་རྒན་དང་མཉམ་དུ་བལྟ་དགོས།  
    *  Find out the mistakes. ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་ངོས་འཛིན་བྱེད་དགོས།
    *  New material should ONLY be provided if a necessity of the student. 
