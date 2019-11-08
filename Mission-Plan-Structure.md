@@ -13,11 +13,11 @@
    *  Dictation (New Vocabulary, Phrases and sentence.) ཚིག་གསར་དང་། ཚིག་དུམ། ཚིག་གྲུབ་སོགས་ཉན་འབྲི།        
 ### 2. Look at sample of the final creation དཔེ་མཚོན་མཉམ་བལྟ། (Input)
    *  Look at the sample of the creation which was previously prepare by the teacher. དྲ་ཐོག་གི་སློབ་ཚན་གྱི་བརྗོད་གཞི་དང་འབྲེལ་བའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྲ་སྒྲིག་བྱས་ནས་མཉམ་དུ་བལྟ་དགོས། 
-   *  Final creation sample can be video, audio, essay, news report etc. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནི་གླེང་མོལ། གཏམ་བཤད། བགྲོ་གླེང་། གསར་འགྱུར་སོགས་བརྙན་དང་། སྒྲ་སོགས་གང་རུང་ནང་ཡོད་པ་ཞིག་ཡིན་དགོས།
+   *  the sample of the final creation can be video, audio, essay, news report etc. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནི་གླེང་མོལ། གཏམ་བཤད། བགྲོ་གླེང་། གསར་འགྱུར་སོགས་བརྙན་དང་། སྒྲ་སོགས་གང་རུང་ནང་ཡོད་པ་ཞིག་ཡིན་དགོས།
    *  Use activities from Input to check the comprehension. ལེན་རྩལ་གྱི་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་དཔེ་མཚོན་གྱི་ནང་དོན་རྟོགས་ཡོད་མེད་བལྟ་དགོས། 
 ### 3. Prepare language needed for the output/final creation བཤད་འབྲི་གྲ་སྒྲིག 
    *  Students need to learn the grammar structure and vocabulary require for the output/final creation. རང་སྐྱ་ཐུབ་པའི་སྒོ་ནས་བསྒྲུབ་བྱ་འགྲུབ་པའི་ཆེད་དུ་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་སོགས་ལ་སྦྱངས་བ་བྱེད་དགོས། 
-   *  Language required for the final creation should take from sample of the final creation. སྐབས་འདིར་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གཞི་ལ་བཞག་ནས་བརྡ་སྤྲོད་དང་ཚིག་གསར་ཁག་སྦྱངས་དགོས།
+   *  Language required for the final creation should take from the sample of the final creation. སྐབས་འདིར་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གཞི་ལ་བཞག་ནས་བརྡ་སྤྲོད་དང་ཚིག་གསར་ཁག་སྦྱངས་དགོས།
    *  Prepare the required language with activity in advance in case the students don't have any. སྐབས་འདིར་སློབ་མར་བརྡ་སྤྲོད་དང་ཚིག་གནད་ཀྱི་དཀའ་ངལ་མེད་ཚེ་དགེ་རྒན་རང་ངོས་ནས་གྲ་སྒྲིག་བྱེད་དགོས། 
    *  Use language activities. དགེ་རྒན་གྱིས་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་གྲ་སྒྲིག་བྱས་པའི་བརྡ་སྤྲོད་དམ་ཚིག་གསར་ལ་སྦྱངས་བ་བྱེད་དགོས།
 ### 4. Test run the final creation  ལག་ལེན་ཚོད་ལྟ། (Output)
