@@ -11,7 +11,7 @@
    *  Revise the lesson on Arapatsa. དྲ་ཐོག་གི་སློབ་ཚན་བསྐྱར་སྦྱོང་བྱོས། 
    *  Question & Answer. སྐབས་འདིར་སློབ་ཕྲུག་དང་དགེ་རྒན་ཕན་ཚུན་བར་དྲི་བ་དྲི་ལན་གྱི་ལམ་ནས་བསྐྱར་སྦྱོང་བྱེད་དགོས།
    *  Dictation (New Vocabulary, Phrases and sentence.) ཚིག་གསར་དང་། ཚིག་དུམ། ཚིག་གྲུབ་སོགས་ཉན་འབྲི།        
-### 2. Look at final creation sample དཔེ་མཚོན་མཉམ་བལྟ། (Input)
+### 2. Look at creation sample དཔེ་མཚོན་མཉམ་བལྟ། (Input)
    *  Look at the creation sample which was previously prepare by the teacher. དྲ་ཐོག་གི་སློབ་ཚན་གྱི་བརྗོད་གཞི་དང་འབྲེལ་བའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྲ་སྒྲིག་བྱས་ནས་མཉམ་དུ་བལྟ་དགོས། 
    *  The creation sample can be video, audio, essay, news report etc. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནི་གླེང་མོལ། གཏམ་བཤད། བགྲོ་གླེང་། གསར་འགྱུར་སོགས་བརྙན་དང་། སྒྲ་སོགས་གང་རུང་ནང་ཡོད་པ་ཞིག་ཡིན་དགོས།
    *  Use activities from Input to check the comprehension. ལེན་རྩལ་གྱི་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་དཔེ་མཚོན་གྱི་ནང་དོན་རྟོགས་ཡོད་མེད་བལྟ་དགོས། 
