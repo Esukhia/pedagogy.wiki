@@ -22,6 +22,7 @@
    *  Use language activities. དགེ་རྒན་གྱིས་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་གྲ་སྒྲིག་བྱས་པའི་བརྡ་སྤྲོད་དམ་ཚིག་གསར་ལ་སྦྱངས་བ་བྱེད་དགོས།
 ### 4. Test run the final creation  ལག་ལེན་ཚོད་ལྟ། (Output)
    *  Students make one similar to creation sample. སློབ་མ་རང་ངོས་ནས་དཔེ་མཚོན་དང་འདྲ་བོ་ཞིག་བཟོ་དགོས། 
+   * Use output activities as scaffolding 
    *  Teacher and students look at the creation together. དཔེ་མཚོན་བཟོས་རྗེས་དགེ་རྒན་དང་མཉམ་དུ་བལྟ་དགོས།  
    *  Find out the mistakes. ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་ངོས་འཛིན་བྱེད་དགོས།
    *  New material should ONLY be provided if a necessity of the student. 
@@ -49,7 +50,7 @@
 7. Find/create a sample of the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་བཟོས་ནས་སྒྲ་སྒྲིག་བྱས་ནས་འཇོག་དགོས།
 8. Take input from any previously created lesson (or mission plan). སློབ་ཚན་སྔོན་མ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་འདེམ།
    * The content of this input (creation sample) should basically be the SAME as the designated final creation. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་དང་བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ནང་དོན་གཅིག་ཡིན་དགོས། 
-   * In case the original lesson plan does not contain input which is same as the desired final mission, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input. གལ་སྲིད་དེ་སྔོན་བཟོས་པའི་སློབ་ཚན་འཆར་འགོད་ཁག་གི་ནང་དུ་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དང་འཚམས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་མེད་ཚེ། སློབ་ཚན་འཆར་འགོད་པ་དང་མཉམ་དུ་གྲོས་བསྡུས་བྱས་ནས་ལུགས་མཐུན་གྱི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་བཟོས་དགོས།
+   * In case the original mission plan does not contain input which is same as the desired final mission, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input. གལ་སྲིད་དེ་སྔོན་བཟོས་པའི་སློབ་ཚན་འཆར་འགོད་ཁག་གི་ནང་དུ་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དང་འཚམས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་མེད་ཚེ། སློབ་ཚན་འཆར་འགོད་པ་དང་མཉམ་དུ་གྲོས་བསྡུས་བྱས་ནས་ལུགས་མཐུན་གྱི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་བཟོས་དགོས།
 9. ID the language activity. བཤད་འབྲི་གྲ་སྒྲིག་གི་བྱེད་སྒོ་འདེམ།(གཏན་འཁེལ་བྱོས།)
 10. ID the fluency activity. བསྐྱར་སྦྱོང་ཡང་སྦྱོང་གི་བྱེད་སྒོ་འདེམ།
 11. ID the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་གཏན་འཁེལ་བྱོས།
