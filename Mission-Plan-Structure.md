@@ -28,7 +28,8 @@
    *  Find out the mistakes. ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་ངོས་འཛིན་བྱེད་དགོས།
    *  New language should ONLY be provided if a necessity of the student. སློབ་ཕྲུག་ལ་ངེས་པར་དུ་དགོས་ན་མ་གཏོགས་ཐ་སྙད་དང་བརྡ་སྤྲོད་གསར་པ་སློབ་མི་ཆོག
 ### 5. Drill where needed བསྐྱར་སྦྱོང་ཡང་སྦྱོང་། 
-   *  Correct, drill and improve where it is needed. གོང་དུ་ངོས་འཛིན་བྱས་ཟིན་པའི་ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་བསྐྱར་སྦྱོང་ཡང་སྦྱོང་བྱེད་དགོས།
+   *  Correct, drill and improve where it is needed ནོར་བཅོས་དང་། བསྐྱར་སྦྱོང་ཡང་སྦྱོང་། དེ་བཞིན་ཡར་རྒྱས་གཏོང་དགོས་ས་ལ་གཏོང་དགོས།
+གོང་དུ་ངོས་འཛིན་བྱས་ཟིན་པའི་ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་བསྐྱར་སྦྱོང་ཡང་སྦྱོང་བྱེད་དགོས།
    *  Use Fluency activities. སྐབས་འདིར་བྱང་ཚད་ཀྱི་བྱེད་སྒོ་གང་རུང་བཀོལ་དགོས།
    *  Teacher may help the students. དགེ་རྒན་གྱིས་རམ་འདེགས་དང་རོགས་རམ་བྱེད་དགོས།
    *  New material should NOT be introduced.
