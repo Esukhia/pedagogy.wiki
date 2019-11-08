@@ -43,18 +43,18 @@
    *  [Virgin Activities Templates](https://docs.google.com/document/d/1M7dryHgZTX0EafKm7IAs42ASWsT4uVRow9ZfY3uDhQc/edit#) 
    *  [Activities with SOP](https://docs.google.com/spreadsheets/d/1ECfxSfEOHI5mYdo5v5m-0hSwRmp3HFk-DXdbOm4Ag_k/edit#gid=0) 
 3. ID level & topic of the lesson. གནས་ཚད་དང་སློབ་ཚན་གྱི་བརྗོད་གཞི་གསལ་བོ་བྲིས།
-4. Define the new skill in a “can do” sentence. སྦྱངས་བྱ་གསར་བ་འམ་བྱེད་ནུས་གསལ་བྱེད་བྲིས།
+4. Define the new skill in a “can-do” sentence. སྦྱངས་བྱ་གསར་བ་འམ་བྱེད་ནུས་གསལ་བྱེད་བྲིས།
 5. Think of mission that will give this new ability to the student. སློབ་ཕྲུག་ལ་ནུས་པ་གསར་བ་སྤྲོད་རྒྱུར་ཕན་པའི་བསྒྲུབ་བྱ་འདེམ།
 6. Define the final creation of the mission (sharable i.e. video clip, post). བསྒྲུབ་བྱའི་མཐའ་འབྲས་གང་ཡིན་གསལ་བོ་བྲིས། ( བརྙན་དང་། སྒྲ རྩོམ་ཐུང་སོགས་དྲ་ཐོག་ཏུ་སྤེལ་ཐུབ་པ་ཞིག་དགོས།)
-7. Find/create a sample of the final mission. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་བཟོས་ནས་སྒྲ་སྒྲིག་བྱས་ནས་འཇོག་དགོས།
+7. Find/create a sample of the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་བཟོས་ནས་སྒྲ་སྒྲིག་བྱས་ནས་འཇོག་དགོས།
 8. Take input from any previously created lesson. སློབ་ཚན་སྔོན་མ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་འདེམ།
    * The content of this input should basically be the SAME as the designated final creation. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་དང་བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ནང་དོན་གཅིག་ཡིན་དགོས། 
    * In case the original lesson plan does not contain input which is same as the desired final mission, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input. གལ་སྲིད་དེ་སྔོན་བཟོས་པའི་སློབ་ཚན་འཆར་འགོད་ཁག་གི་ནང་དུ་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དང་འཚམས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་མེད་ཚེ། སློབ་ཚན་འཆར་འགོད་པ་དང་མཉམ་དུ་གྲོས་བསྡུས་བྱས་ནས་ལུགས་མཐུན་གྱི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་བཟོས་དགོས།
 9. ID the language activity. བཤད་འབྲི་གྲ་སྒྲིག་གི་བྱེད་སྒོ་འདེམ།(གཏན་འཁེལ་བྱོས།)
 10. ID the fluency activity. བསྐྱར་སྦྱོང་ཡང་སྦྱོང་གི་བྱེད་སྒོ་འདེམ།
 11. ID the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་གཏན་འཁེལ་བྱོས།
-12. Check lesson with advisor. བསྒྲུབ་བྱ་འཆར་འགོད་སློབ་ཚན་འཆར་འགོད་པ་རྒན་པས་འགྲིག་ཡོད་མེད་ལ་ལྟ་དགོས།
+12. Check mission plan with advisor. བསྒྲུབ་བྱ་འཆར་འགོད་སློབ་ཚན་འཆར་འགོད་པ་རྒན་པས་འགྲིག་ཡོད་མེད་ལ་ལྟ་དགོས།
      * Adjust as necessary. སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས།
-13. Test lesson on students. བསྒྲུབ་བྱ་འཆར་འགོད་ཚོད་ལྟ་བྱོས།
+13. Test mission plan on students. བསྒྲུབ་བྱ་འཆར་འགོད་ཚོད་ལྟ་བྱོས།
      * Adjust as necessary. སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས། 
-14. Submit lesson to TSL material folder. བསྒྲུབ་བྱ་འཆར་འགོད་གྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་བྱེད་དགོས།
+14. Submit mission plan to TSL material folder. བསྒྲུབ་བྱ་འཆར་འགོད་གྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་བྱེད་དགོས།
