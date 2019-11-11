@@ -28,36 +28,35 @@
    *  Find out the mistakes. ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་ངོས་འཛིན་བྱེད་དགོས།
    *  New language should ONLY be provided if a necessity of the student. སློབ་ཕྲུག་ལ་ངེས་པར་དུ་དགོས་ན་མ་གཏོགས་ཐ་སྙད་དང་བརྡ་སྤྲོད་གསར་པ་སློབ་མི་ཆོག
 ### 5. Drill where needed བསྐྱར་སྦྱོང་ཡང་སྦྱོང་། 
-   *  Correct, drill and improve where it is needed ནོར་བཅོས་དང་། བསྐྱར་སྦྱོང་ཡང་སྦྱོང་། དེ་བཞིན་ཡར་རྒྱས་གཏོང་དགོས་ས་ལ་གཏོང་དགོས།
-གོང་དུ་ངོས་འཛིན་བྱས་ཟིན་པའི་ནོར་འཁྲུལ་དང་མ་འདང་ས་གང་ཡོད་བསྐྱར་སྦྱོང་ཡང་སྦྱོང་བྱེད་དགོས།
-   *  Use Fluency activities. སྐབས་འདིར་བྱང་ཚད་ཀྱི་བྱེད་སྒོ་གང་རུང་བཀོལ་དགོས།
-   *  Teacher may help the students. དགེ་རྒན་གྱིས་རམ་འདེགས་དང་རོགས་རམ་བྱེད་དགོས།
-   *  New material should NOT be introduced.
-### 6. Produce actual creation and share བསྒྲུབ་བྱ་དངོས་གཞི། 
-   *  Students need to make the actual creation in real situation. འདིར་སློབ་མ་དངོས་ཡུལ་དུ་སོང་ནས་དཔེ་མཚོན་ནང་བཞིན་གྱི་བརྙན་དང་སྒྲ་སོགས་ལེན་དགོས།
-   *  The final creation should similar to creation sample. སྐབས་འདིར་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དེ་དཔེ་མཚོན་ནང་བཞིན་ཡོང་བར་འབད་བརྩོན་བྱེད་དགོས།
-   *  The Final Creation should publish on any social media and share. བསྒྲུབ་བྱའི་མཐའ་འབྲས་སློབ་གྲྭའི་དྲ་རྒྱ་སོགས་ཀྱི་སྟེང་འགོད་དགོས།
+   *  Correct, drill and improve where it is needed. ནོར་བཅོས་དགོས་ས་ལ་བྱེད་དེ་བསྐྱར་སྦྱོང་ཡང་སྦྱོང་བྱས་ནས་ཡར་རྒྱས་གཏོང་དགོས།
+   *  Use Fluency activities. སྐབས་འདིར་བྱང་ཚད་ཀྱི་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་དགོས།
+   *  Teacher may help the students. དགེ་རྒན་གྱིས་སློབ་མར་རམ་འདེགས་བྱེད་དགོས།
+   *  New material should NOT be introduced. བརྡ་སྤྲོད་དང་ཐ་སྙད་གསར་པ་སོགས་ངོ་སྤྲོད་བྱེད་མི་ཆོག
+### 6. Produce actual creation and share བསྒྲུབ་བྱ་དངོས་གཞི་དང་དེ་ཁྱབ་སྤེལ།
+   *  Students need to make the actual creation in real situation. སློབ་མས་བསྒྲུབ་བྱ་དངོས་གཞི་ཡུལ་དངོས་ནས་བཟོ་དགོས། 
+   *  The final creation should similar to creation sample. བསྒྲུབ་བྱའི་མཐའ་འབྲས་དེ་ངེས་པར་དུ་དཔེ་མཚོན་བཞིན་ཡོང་བ་བྱེད་དགོས།
+   *  The Final Creation should publish on any social media and share. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ངེས་པར་དུ་སྤྱི་ཚོགས་དྲ་བའི་ཐོག་སྤེལ་དགོས།
 
 # B) Mission Plan SOP བསྒྲུབ་བྱ་འཆར་འགོད་སྒྲིག་སྟངས་ཀྱི་རིམ་པ།
 
-1. Copy the [mission plan template](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit) དྲ་ཐག་འདི་ནང་གི་ཡིག་ཆ་ལས་[བསྒྲུབ་བྱ་འཆར་འགོད་ཀྱི་མ་དཔེ་བཤུས།](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit)
-2. Open the following documents: གཤམ་གྱི་ཡིག་ཆ་ཁག་ཁ་ཕྱེ། 
+1. Copy the [mission plan template](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit) [བསྒྲུབ་བྱ་འཆར་འགོད་ཀྱི་དྲ་ཐག་གི་]མ་དཔེ་བཤུས།(https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit)
+2. Open the following documents: གཤམ་གྱི་ཡིག་ཆ་ཁག་ཁ་ཕྱེས། 
    *  [Curriculum Plan](https://docs.google.com/spreadsheets/d/1h9b4RYENso7JWyfuphaAzmUFqTe1lUyGOG_60ssA2gk/edit#gid=0)
    *  [Virgin Activities Templates](https://docs.google.com/document/d/1M7dryHgZTX0EafKm7IAs42ASWsT4uVRow9ZfY3uDhQc/edit#) 
    *  [Activities with SOP](https://docs.google.com/spreadsheets/d/1ECfxSfEOHI5mYdo5v5m-0hSwRmp3HFk-DXdbOm4Ag_k/edit#gid=0) 
-3. ID level & topic of the lesson. གནས་ཚད་དང་སློབ་ཚན་གྱི་བརྗོད་གཞི་གསལ་བོ་བྲིས།
-4. Define the new skill in a “can-do” sentence. སྦྱངས་བྱ་གསར་བ་འམ་བྱེད་ནུས་གསལ་བྱེད་བྲིས།
-5. Think of mission that will give this new ability to the student. སློབ་ཕྲུག་ལ་ནུས་པ་གསར་བ་སྤྲོད་རྒྱུར་ཕན་པའི་བསྒྲུབ་བྱ་འདེམ།
-6. Define the final creation of the mission (sharable i.e. video clip, post). བསྒྲུབ་བྱའི་མཐའ་འབྲས་གང་ཡིན་གསལ་བོ་བྲིས། ( བརྙན་དང་། སྒྲ རྩོམ་ཐུང་སོགས་དྲ་ཐོག་ཏུ་སྤེལ་ཐུབ་པ་ཞིག་དགོས།)
-7. Find/create a sample of the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་བཟོས་ནས་སྒྲ་སྒྲིག་བྱས་ནས་འཇོག་དགོས།
-8. Take input from any previously created lesson (or mission plan). སློབ་ཚན་སྔོན་མ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་འདེམ།
+3. ID level & topic of the lesson. གནས་ཚད་དང་སློབ་ཚན་གྱི་བརྗོད་གཞི་གསལ་པོར་བྲིས།
+4. Define the new skill in a “can-do” sentence. སྦྱངས་བྱ་གསར་པ་བྱེད་ནུས་གསལ་བྱེད་ཀྱི་ཐོག་ནས་གསལ་པོ་བཟོས།
+5. Think of mission that will give this new ability to the student. སློབ་ཕྲུག་ལ་ནུས་པ་གསར་པ་སྤྲད་ཐུབ་པའི་བསྒྲུབ་བྱ་འདེམས།
+6. Define the final creation of the mission (sharable i.e. video clip, post). བསྒྲུབ་བྱའི་མཐའ་འབྲས་གང་ཡིན་གསལ་པོ་བཟོས། ( བརྙན་དང་། སྒྲ། རྩོམ་ཐུང་སོགས་དྲ་ཐོག་ཏུ་སྤེལ་ཐུབ་པ་ཞིག་དགོས།)
+7. Find/create a sample of the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་བཟོ་དགོས།
+8. Take input from any previously created lesson (or mission plan). སློབ་ཚན་སྔོན་མ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་འདེམས།
    * The content of this input (creation sample) should basically be the SAME as the designated final creation. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་དང་བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ནང་དོན་གཅིག་ཡིན་དགོས། 
-   * In case the original mission plan does not contain input which is same as the desired final mission, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input. གལ་སྲིད་དེ་སྔོན་བཟོས་པའི་སློབ་ཚན་འཆར་འགོད་ཁག་གི་ནང་དུ་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དང་འཚམས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་མེད་ཚེ། སློབ་ཚན་འཆར་འགོད་པ་དང་མཉམ་དུ་གྲོས་བསྡུས་བྱས་ནས་ལུགས་མཐུན་གྱི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་བཟོས་དགོས།
-9. ID the language activity. བཤད་འབྲི་གྲ་སྒྲིག་གི་བྱེད་སྒོ་འདེམ།(གཏན་འཁེལ་བྱོས།)
-10. ID the fluency activity. བསྐྱར་སྦྱོང་ཡང་སྦྱོང་གི་བྱེད་སྒོ་འདེམ།
-11. ID the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་གཏན་འཁེལ་བྱོས།
-12. Check mission plan with advisor. བསྒྲུབ་བྱ་འཆར་འགོད་སློབ་ཚན་འཆར་འགོད་པ་རྒན་པས་འགྲིག་ཡོད་མེད་ལ་ལྟ་དགོས།
-     * Adjust as necessary. སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས།
-13. Test mission plan on students. བསྒྲུབ་བྱ་འཆར་འགོད་ཚོད་ལྟ་བྱོས།
-     * Adjust as necessary. སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས། 
-14. Submit mission plan to TSL material folder. བསྒྲུབ་བྱ་འཆར་འགོད་གྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་བྱེད་དགོས།
+   * In case the original mission plan does not contain input which is same as the desired final mission, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input. གལ་སྲིད་དེ་སྔོན་བཟོས་པའི་སློབ་ཚན་འཆར་འགོད་ཁག་གི་ནང་དུ་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དང་འཚམས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་མེད་ཚེ། སློབ་ཚན་འཆར་འགོད་པ་དང་མཉམ་དུ་གྲོས་བསྡུར་བྱས་ནས་ལུགས་མཐུན་གྱི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་བཟོ་དགོས།
+9. ID the language activity. བཤད་འབྲི་གྲ་སྒྲིག་གི་བྱེད་སྒོ་ཞིག་འདེམས།
+10. ID the fluency activity. བསྐྱར་སྦྱོང་ཡང་སྦྱོང་གི་བྱེད་སྒོ་ཞིག་འདེམས།
+11. ID the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཞིག་འདེམས།
+12. Check mission plan with advisor. བསྒྲུབ་བྱ་འཆར་འགོད་སློབ་ཚན་འཆར་འགོད་པ་རྒན་པར་བསྟན་ནས་འགྲིག་ཡོད་མེད་ལྟ་དགོས།
+     * Adjust as necessary. བཟོ་བཅོས་དགོས་ཚེ་སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས།
+13. Test mission plan on students. སློབ་ཕྲུག་དང་ལྷན་དུ་བསྒྲུབ་བྱའི་འཆར་འགོད་ཚོད་ལྟ་བྱོས།
+     * Adjust as necessary. བཟོ་བཅོས་དགོས་ཚེ་སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས། 
+14. Submit mission plan to TSL material folder. བསྒྲུབ་བྱ་འཆར་འགོད་གྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་དགོས།
