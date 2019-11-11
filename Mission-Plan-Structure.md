@@ -35,9 +35,9 @@
 ### 6. Produce actual creation and share བསྒྲུབ་བྱ་དངོས་གཞི་དང་དེ་ཁྱབ་སྤེལ།
    *  Students need to make the actual creation in real situation. སློབ་མས་བསྒྲུབ་བྱ་དངོས་གཞི་ཡུལ་དངོས་ནས་བཟོ་དགོས། 
    *  The final creation should similar to creation sample. བསྒྲུབ་བྱའི་མཐའ་འབྲས་དེ་ངེས་པར་དུ་དཔེ་མཚོན་བཞིན་ཡོང་བ་བྱེད་དགོས།
-   *  The Final Creation should publish on any social media and share. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ངེས་པར་དུ་སྤྱི་ཚོགས་དྲ་བའི་ཐོག་སྤེལ་དགོས།
+   *  The Final Creation should publish on any social media and share. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ངེས་པར་དུ་སྤྱི་ཚོགས་དྲ་རྒྱའི་ཐོག་སྤེལ་དགོས།
 
-# B) Mission Plan SOP བསྒྲུབ་བྱ་འཆར་འགོད་སྒྲིག་སྟངས་ཀྱི་རིམ་པ།
+# B) Mission Plan SOP བསྒྲུབ་བྱའི་འཆར་འགོད་སྒྲིག་སྟངས་ཀྱི་རིམ་པ།
 
 1. Copy the [mission plan template](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit) [བསྒྲུབ་བྱ་འཆར་འགོད་ཀྱི་དྲ་ཐག་གི་]མ་དཔེ་བཤུས།(https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit)
 2. Open the following documents: གཤམ་གྱི་ཡིག་ཆ་ཁག་ཁ་ཕྱེས། 
