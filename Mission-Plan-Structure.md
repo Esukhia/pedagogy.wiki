@@ -44,11 +44,11 @@
    *  [Curriculum Plan](https://docs.google.com/spreadsheets/d/1h9b4RYENso7JWyfuphaAzmUFqTe1lUyGOG_60ssA2gk/edit#gid=0)
    *  [Virgin Activities Templates](https://docs.google.com/document/d/1M7dryHgZTX0EafKm7IAs42ASWsT4uVRow9ZfY3uDhQc/edit#) 
    *  [Activities with SOP](https://docs.google.com/spreadsheets/d/1ECfxSfEOHI5mYdo5v5m-0hSwRmp3HFk-DXdbOm4Ag_k/edit#gid=0) 
-3. ID level & topic of the lesson. གནས་ཚད་དང་སློབ་ཚན་གྱི་བརྗོད་གཞི་གསལ་པོར་བྲིས།
-4. Define the new skill in a “can-do” sentence. སྦྱངས་བྱ་གསར་པ་བྱེད་ནུས་གསལ་བྱེད་ཀྱི་ཐོག་ནས་གསལ་པོ་བཟོས།
+3. ID level & topic of the lesson. གནས་ཚད་དང་སློབ་ཚན་གྱི་བརྗོད་གཞི་གསལ་པོ་བྲིས།
+4. Define the new skill in a “can-do” sentence. སྦྱང་བྱ་གསར་པ་བྱེད་ནུས་གསལ་བྱེད་ཀྱི་ཐོག་ནས་གསལ་པོ་བཟོས།
 5. Think of mission that will give this new ability to the student. སློབ་ཕྲུག་ལ་ནུས་པ་གསར་པ་སྤྲད་ཐུབ་པའི་བསྒྲུབ་བྱ་འདེམས།
 6. Define the final creation of the mission (sharable i.e. video clip, post). བསྒྲུབ་བྱའི་མཐའ་འབྲས་གང་ཡིན་གསལ་པོ་བཟོས། ( བརྙན་དང་། སྒྲ། རྩོམ་ཐུང་སོགས་དྲ་ཐོག་ཏུ་སྤེལ་ཐུབ་པ་ཞིག་དགོས།)
-7. Find/create a sample of the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་བཟོ་དགོས།
+7. Find/create a sample of the final creation. བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་དཔེ་མཚོན་བཙལ་བའམ་གསར་པ་བཟོ་དགོས།
 8. Take input from any previously created lesson (or mission plan). སློབ་ཚན་སྔོན་མ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་འདེམས།
    * The content of this input (creation sample) should basically be the SAME as the designated final creation. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་དང་བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ནང་དོན་གཅིག་ཡིན་དགོས། 
    * In case the original mission plan does not contain input which is same as the desired final mission, material developers may create new input under the guidance of a developer familiar with and approved in the process of grading to create new input. གལ་སྲིད་དེ་སྔོན་བཟོས་པའི་སློབ་ཚན་འཆར་འགོད་ཁག་གི་ནང་དུ་བསྒྲུབ་བྱའི་མཐའ་འབྲས་དང་འཚམས་པའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་མེད་ཚེ། སློབ་ཚན་འཆར་འགོད་པ་དང་མཉམ་དུ་གྲོས་བསྡུར་བྱས་ནས་ལུགས་མཐུན་གྱི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་བཟོ་དགོས།
@@ -59,4 +59,4 @@
      * Adjust as necessary. བཟོ་བཅོས་དགོས་ཚེ་སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས།
 13. Test mission plan on students. སློབ་ཕྲུག་དང་ལྷན་དུ་བསྒྲུབ་བྱའི་འཆར་འགོད་ཚོད་ལྟ་བྱོས།
      * Adjust as necessary. བཟོ་བཅོས་དགོས་ཚེ་སྐབས་དང་བསྟུན་ནས་བཟོ་བཅོས་རྒྱོབས། 
-14. Submit mission plan to TSL material folder. བསྒྲུབ་བྱ་འཆར་འགོད་གྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་དགོས།
+14. Submit mission plan to TSL material folder. བསྒྲུབ་བྱའི་འཆར་འགོད་ཀྱི་རྒྱུ་ཆ་ཡོད་ཚད་ཡིག་སྣོད་གཅིག་གི་ནང་བླུགས་ནས་(TSL material)ཞེས་པའི་ཡིག་སྣོད་ནང་དུ་འཇོག་དགོས།
