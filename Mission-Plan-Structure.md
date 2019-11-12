@@ -39,7 +39,7 @@
 
 # B) Mission Plan SOP བསྒྲུབ་བྱའི་འཆར་འགོད་སྒྲིག་སྟངས་ཀྱི་རིམ་པ།
 
-1. Copy the [mission plan template](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit) [བསྒྲུབ་བྱ་འཆར་འགོད་ཀྱི་དྲ་ཐག་གི་]མ་དཔེ་བཤུས།(https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit)
+1. Copy the [mission plan template](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit) [བསྒྲུབ་བྱ་འཆར་འགོད་ཀྱི་དྲ་ཐག་གི་](https://docs.google.com/document/d/1cwISAigniomhnHJIhxdIuanRiIGCLQe2fCvxQCDTsLA/edit)མ་དཔེ་བཤུས།
 2. Open the following documents: གཤམ་གྱི་ཡིག་ཆ་ཁག་ཁ་ཕྱེས། 
    *  [Curriculum Plan](https://docs.google.com/spreadsheets/d/1h9b4RYENso7JWyfuphaAzmUFqTe1lUyGOG_60ssA2gk/edit#gid=0)
    *  [Virgin Activities Templates](https://docs.google.com/document/d/1M7dryHgZTX0EafKm7IAs42ASWsT4uVRow9ZfY3uDhQc/edit#) 
