@@ -16,7 +16,7 @@
    *  The creation sample can be video, audio, essay, news report etc. སྐབས་འདིའི་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནི་བརྙན་ཐུང་དང་། སྒྲ། རྩོམ་ཡིག གསར་འགྱུར་སོགས་ཅི་རིགས་པ་ཡིན་ཆོག
    *  Use activities from Input to check the comprehension. ལེན་རྩལ་གྱི་བྱེད་སྒོ་གང་རུང་ཞིག་བཀོལ་ནས་བསྒྲུབ་བྱའི་དཔེ་མཚོན་གྱི་ནང་དོན་རྟོགས་ཡོད་མེད་བལྟ་དགོས། 
 ### 3. Prepare language needed for the output/final creation བསྒྲུབ་བྱའི་མཐའ་འབྲས་ཀྱི་ཆེད་དུ་བཤད་འབྲི་གྲ་སྒྲིག་གྱིས། 
-   *  Students need to learn the grammar structure and vocabulary require for the output/final creation. སློབ་མས་བསྒྲུབ་བྱ་ལ་ཉེ་བར་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་སྦྱོང་དགོས། 
+   *  Students need to learn the grammar structure and vocabulary required for the output/final creation. སློབ་མས་བསྒྲུབ་བྱ་ལ་ཉེ་བར་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་སྦྱོང་དགོས། 
    *  Language required for the final creation should take from the sample of the final creation. བསྒྲུབ་བྱ་ལ་ཉེ་བར་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཚིག་གསར་རྣམས་ངེས་པར་དུ་བསྒྲུབ་བྱའི་དཔེ་མཚོན་ནས་ལེན་དགོས།
    *  Prepare the required language with activity in advance in case the students don't have any. 
 བྱེད་སྒོ་ལ་ཉེ་བར་མཁོ་བའི་བརྡ་སྤྲོད་དང་ཐ་སྙད་སོགས་སྔོན་ཚུད་ནས་གྲ་སྒྲིག་བྱེད་དགོས། 
