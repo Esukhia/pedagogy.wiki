@@ -3,7 +3,7 @@
 # A) Mission Plan Structure བསྒྲུབ་བྱའི་འཆར་འགོད། (སྤྱི་ཁོག)
 |       |         |            |            |
 ---------|----------|----------|-------------
-**Students སློབ་མ།**  | Immersion མྱུར་སྦྱོང་།, Class འཛིན་གྲྭ།, 1:1 དགེ་རྒན་གཅིག་ལ་སློབ་ཕྲུག་གཅིག, TFL བོད་ཡིག་གི་ཁོར་ཡུག་མེད་པའི་སྤྱི་ཚོགས་ནང་བོད་ཡིག་སྦྱོང་བ།  ( choose one, གོང་གི་བཞི་ལས་གཅིག་འདེམས།)|  **Skill རྩལ་གཙོ་བོ།** | Listening & Speaking or Reading & Writing. བཤད་ཉན། འབྲི་ཀློག (choose one between this two, འདི་གཉིས་ཀྱི་ནང་ནས་གཅིག་འདེམས་དགོས།)
+**Students སློབ་མ།**  | Immersion མྱུར་སྦྱོང་།, Class འཛིན་གྲྭ།, 1:1 དགེ་རྒན་གཅིག་ལ་སློབ་ཕྲུག་གཅིག, TFL བོད་ཡིག་གི་ཁོར་ཡུག་མེད་པའི་སྤྱི་ཚོགས་ནང་བོད་ཡིག་སྦྱོང་བ།  ( choose one, གོང་གི་བཞི་ལས་གཅིག་འདེམས།)|  **Skill རྩལ་གཙོ་བོ།** | Listening & Speaking or Reading & Writing. བཤད་ཉན། འབྲི་ཀློག (choose one between these two, འདི་གཉིས་ཀྱི་ནང་ནས་གཅིག་འདེམས་དགོས།)
 **Can-do བྱེད་ནུས་གསར་པ།** | Mention the can-do statement clearly བྱེད་ནུས་གསར་པ་གང་ཡིན་ཁ་གསལ་འབྲི་དགོས།                       | **Final Creation མཐའ་འབྲས།** | e.g Video, audio, essay, reports etc.(དཔེར་ན། བརྙན་ཐུང་དང་། སྒྲ། རྩོམ་ཡིག གསར་འགྱུར་སོགས། )
 **Mission Instruction བསྒྲུབ་བྱ་ངོ་སྤྲོད།**| Briefly explain how to do the final creation. མཐའ་འབྲས་ཇི་ལྟར་སྒྲུབ་དགོས་མིན་གྱི་སྐོར་ལ་འགྲེལ་བཤད་ཐུང་ཐུང་གནང་། | **Share སྤེལ་ཡུལ།** | Where to share or publish the final creation. མཐའ་འབྲས་སྤེལ་ས་གང་ཡིན་གསལ་པོ་འབྲི་དགོས།
 **Teacher's responsibility དགེ་རྒན་གྱི་ལས་འགན།** |                | **Student's responsibility སློབ་ཕྲུག་གི་ལས་འགན།**   
